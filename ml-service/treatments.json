@@ -1,0 +1,21 @@
+{
+  "Apple___Apple_scab": {
+    "severity": "medium",
+    "organic": ["Remove infected leaves", "Neem oil spray weekly", "Copper sulfate"],
+    "chemical": ["Mancozeb 75% WP", "Captan fungicide"],
+    "prevention": ["Plant resistant varieties", "Prune for air circulation", "Avoid overhead watering"]
+  },
+  "Apple___Black_rot": {
+    "severity": "high",
+    "organic": ["Remove mummified fruits", "Bordeaux mixture"],
+    "chemical": ["Myclobutanil", "Thiophanate-methyl"],
+    "prevention": ["Sanitation", "Prune dead wood", "Improve drainage"]
+  },
+  "Tomato___Late_blight": {
+    "severity": "high",
+    "organic": ["Destroy infected plants", "Copper fungicide"],
+    "chemical": ["Chlorothalonil", "Mancozeb"],
+    "prevention": ["Certified seeds", "Mulching", "Drip irrigation"]
+  }
+  // ... add all 38 classes
+}
