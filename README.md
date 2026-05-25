@@ -64,7 +64,7 @@ The app runs on a **split execution model**:
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/AlphaCrop_AI.git
+git clone https://github.com/JayeshJadhav28/alphacrop-ai.git
 cd AlphaCrop_AI
 ```
 
